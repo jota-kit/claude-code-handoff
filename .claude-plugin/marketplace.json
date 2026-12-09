@@ -1,0 +1,8 @@
+{
+  "name": "claude-code-handoff",
+  "owner": { "name": "jota-kit" },
+  "description": "Hand a long Claude Code session off to a fresh one before it keeps re-reading the whole conversation.",
+  "plugins": [
+    { "name": "handoff", "source": "./plugins/handoff", "description": "Writes a handoff note when one reply re-reads too much conversation; /clear or a new session continues from it." }
+  ]
+}

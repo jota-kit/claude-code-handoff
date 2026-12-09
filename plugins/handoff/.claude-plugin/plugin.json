@@ -1,0 +1,6 @@
+{
+  "name": "handoff",
+  "version": "1.0.0",
+  "description": "When a reply starts re-reading too much conversation, Claude writes a handoff note once; /clear or a new session continues from it. Classic hooks: works in the terminal CLI, IDEs and the desktop app.",
+  "author": { "name": "jota-kit" }
+}
